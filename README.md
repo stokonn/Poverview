@@ -25,7 +25,6 @@ The long-term product is a Linux desktop application paired with an Android comp
 ## Planned applications
 
 | Application | Role | Initial platform |
-| --- | --- | --- |
 | Poverview Desktop | Primary workspace, project discovery, local collectors, integrations, pairing, and sync host | Linux |
 | Poverview Android | Offline-capable companion with synchronized project context and editing of supported metadata | Android |
 
